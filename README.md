@@ -1,1 +1,1 @@
-www.littledev.qzz.com
+www.littledev.qzz.io
